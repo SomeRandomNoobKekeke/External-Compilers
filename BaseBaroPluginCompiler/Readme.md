@@ -11,7 +11,7 @@ You can use scripts in `./Scripts`, they need to be called from the folder that'
 if it says "can't get Barotrauma.dll` try restoring solutions
 
 if you are on windows you can add Scripts folder to PATH to call it from anywhere, idk if it's cursed or ok  
-You can also add it with scripts, note that to remove you need to call remove scripts from the same folder
+You can also add it with scripts, note that to remove it you need to call remove scripts from the same folder
 
 It automatically creates `PluginInfo.xml`, but doesn't touch the `filelist.xml`  
 If you need to move some files create `CopyFiles.props` in source mod folder, check `CopyFiles.props` here for example

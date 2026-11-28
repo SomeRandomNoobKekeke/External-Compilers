@@ -12,6 +12,7 @@
 
   <ItemGroup>
     <Compile Include="$(SourceModDir)/CSharp/Server/**/*.cs" />
+    <Compile Include="$(SourceModDir)/Source Code/Server/**/*.cs" />
     <Compile Include="$(SourceModDir)/ServerProject/ServerSource/**/*.cs" />
   </ItemGroup>
 

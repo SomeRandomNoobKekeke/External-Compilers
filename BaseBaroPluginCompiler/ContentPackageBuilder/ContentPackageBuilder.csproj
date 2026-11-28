@@ -1,0 +1,38 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <DisableFastUpToDateCheck>true</DisableFastUpToDateCheck>
+  </PropertyGroup>
+
+  <Import Project="..\BuildData.props" />
+
+  <Import Project="$(SourceModDir)\CopyFiles.props" Condition="Exists('$(SourceModDir)\CopyFiles.props')" />
+
+  <UsingTask TaskName="ReplaceTokenInFile" TaskFactory="RoslynCodeTaskFactory" AssemblyFile="$(MSBuildToolsPath)\Microsoft.Build.Tasks.Core.dll">
+    <ParameterGroup>
+      <FilePath ParameterType="System.String" Required="true" />
+      <Token ParameterType="System.String" Required="true" />
+      <Value ParameterType="System.String" Required="true" />
+    </ParameterGroup>
+
+    <Task>
+      <Code Type="Fragment" Language="cs">
+      <![CDATA[
+        var text = System.IO.File.ReadAllText(FilePath);
+        text = text.Replace(Token, Value);
+        System.IO.File.WriteAllText(FilePath, text);
+      ]]>
+    </Code>
+    </Task>
+  </UsingTask>
+
+  <Target Name="CopyModFiles" AfterTargets="CopyFilesToOutputDirectory">
+    <ItemGroup>
+      <ModFiles Include="$(MSBuildThisFileDirectory)PluginInfo.xml" />
+      <HowToCompile Include="$(MSBuildThisFileDirectory)How to compile this.txt" />
+    </ItemGroup>
+
+    <Copy SourceFiles="@(ModFiles)" DestinationFolder="$(TargetModDir)\" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(HowToCompile)" DestinationFolder="$(SourceModDir)\" SkipUnchangedFiles="true" />
+  </Target>
+</Project>

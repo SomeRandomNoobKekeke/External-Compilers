@@ -1,0 +1,8 @@
+<Project>
+  <Target Name="CopyFiles" AfterTargets="Build">
+    <ItemGroup>
+      <Content Include="$(SourceModDir)\Move To Compiled\**\*.*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(Content)" DestinationFolder="$(TargetModDir)%(RecursiveDir)" />
+  </Target>
+</Project>

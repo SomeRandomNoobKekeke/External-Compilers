@@ -12,6 +12,7 @@
     <Content Include="$(MSBuildThisFileDirectory)SharedItems.props" />
     <Compile Include="$(MSBuildThisFileDirectory)\SharedSource\**\*.cs" />
 
+    <Compile Include="$(SourceModDir)/BuildSpecific/Vanilla/**/*.cs" />
     <Compile Include="$(SourceModDir)/CSharp/Shared/**/*.cs" />
     <Compile Include="$(SourceModDir)/SharedProject/SharedSource/**/*.cs" />
   </ItemGroup>

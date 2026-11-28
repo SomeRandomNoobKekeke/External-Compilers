@@ -1,6 +1,6 @@
 Based on https://github.com/FakeFishGames/BaseBaroPlugin  
 
-But it also compiles files from `$(SourceModDir)/CSharp/*`, `$(SourceModDir)/ClientProject/ClientSource/*` into `$(TargetModDir)/bin`  
+But it also compiles files from `$(SourceModDir)/CSharp/**`, `$(SourceModDir)/ClientProject/ClientSource/**`, `$(SourceModDir)/BuildSpecific/Vanilla/**` into `$(TargetModDir)/bin`  
 `SourceModDir` and `TargetModDir` should be passed as parameters to `dotnet build`
 
 You can use scripts in `./Scripts`, they need to be called from the folder that's supposed to be compiled

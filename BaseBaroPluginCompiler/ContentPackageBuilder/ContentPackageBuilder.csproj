@@ -28,11 +28,13 @@
 
   <Target Name="CopyModFiles" AfterTargets="CopyFilesToOutputDirectory">
     <ItemGroup>
-      <ModFiles Include="$(MSBuildThisFileDirectory)PluginInfo.xml" />
+      <PluginInfo Include="$(MSBuildThisFileDirectory)PluginInfo.xml" />
+      <Filelist Include="$(MSBuildThisFileDirectory)filelist.xml" />
       <HowToCompile Include="$(MSBuildThisFileDirectory)How to compile this.txt" />
     </ItemGroup>
 
-    <Copy SourceFiles="@(ModFiles)" DestinationFolder="$(TargetModDir)\" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(PluginInfo)" DestinationFolder="$(TargetModDir)\" Condition="!Exists('$(TargetModDir)\PluginInfo.xml')" />
+    <Copy SourceFiles="@(Filelist)" DestinationFolder="$(TargetModDir)\" Condition="!Exists('$(TargetModDir)\Filelist.xml')" />
     <Copy SourceFiles="@(HowToCompile)" DestinationFolder="$(SourceModDir)\" SkipUnchangedFiles="true" />
   </Target>
 </Project>

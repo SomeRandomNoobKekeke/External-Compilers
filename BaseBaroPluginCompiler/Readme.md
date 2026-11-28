@@ -20,7 +20,7 @@ You can use scripts in `./Scripts`, they need to be called from the folder that'
 if it says `can't get Barotrauma.dll` try calling `Mod Compiler Restore *` scripts
 
 if you are on windows you can add Scripts folder to `PATH` to call it from anywhere, idk if it's cursed or ok  
-You do this with `Add this folder to PATH.ps1`, `Remove this folder from PATH.ps1` scripts  
+You can do this with `Add this folder to PATH.ps1`, `Remove this folder from PATH.ps1` scripts  
 Note that to remove it you need to call remove script from the same folder
 
 It creates `PluginInfo.xml`, `filelist.xml` in `TargetModDir` but only if they don't exist  

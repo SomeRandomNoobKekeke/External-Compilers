@@ -1,1 +1,3 @@
 it was compiled with https://github.com/SomeRandomNoobKekeke/External-Compilers/tree/main/BaseBaroPluginCompiler
+
+if you want to analyze it and want IDE hints try this https://github.com/SomeRandomNoobKekeke/External-Compilers/tree/main/Companion%20Project

@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <SourceModDir>../../</SourceModDir>
+    <ModDeployDir>../Build</ModDeployDir>
+  </PropertyGroup>
+</Project>

@@ -13,6 +13,7 @@
     <Compile Include="$(MSBuildThisFileDirectory)\SharedSource\**\*.cs" />
 
     <Compile Include="$(SourceModDir)/BuildSpecific/Vanilla/**/*.cs" />
+    <!-- <Compile Include="$(SourceModDir)/BuildSpecific/LuaPlugin/**/*.cs" /> -->
     <Compile Include="$(SourceModDir)/CSharp/Shared/**/*.cs" />
     <Compile Include="$(SourceModDir)/Source Code/Shared/**/*.cs" />
     <Compile Include="$(SourceModDir)/SharedProject/SharedSource/**/*.cs" />

@@ -1,0 +1,16 @@
+<Project>
+  <PropertyGroup>
+    <AppDataLocalDir>$([System.Environment]::GetFolderPath(SpecialFolder.LocalApplicationData))</AppDataLocalDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- TODO: Remove when we upgrade to NET 10 -->
+    <PackageReference Include="System.Collections.Immutable" Version="9.0.0" />
+    <!-- Add misc references here -->
+
+    <!-- <Reference Include="LuaCsForBarotraumaPluginClient">
+      <HintPath>$(AppDataLocalDir)\Daedalic Entertainment GmbH\Barotrauma\WorkshopMods\Installed\3693624471\Windows\Client\LuaCsForBarotraumaPluginClient.dll</HintPath>
+    </Reference> -->
+
+  </ItemGroup>
+</Project>

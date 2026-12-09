@@ -2,4 +2,4 @@ Repo containing solution templates for barotrauma mods that've been setup to com
 
 So you could for example compile "in-memory" mods into vanilla plugins without any setup
 
-Read nested readmes, I might add a template for compiling into Lua plugins
+Read nested readmes, I might more garbage

@@ -3,5 +3,6 @@
     <PlatformName>Windows</PlatformName>
     <DefineConstants>$(DefineConstants);WINDOWS</DefineConstants>
   </PropertyGroup>
+  <Import Project="$(SourceModDir)\References.Windows.props" Condition="Exists('$(SourceModDir)\References.Windows.props')" />
   <Import Project="ClientItems.props" />
 </Project>

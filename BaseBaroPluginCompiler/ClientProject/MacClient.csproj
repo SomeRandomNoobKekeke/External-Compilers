@@ -3,5 +3,6 @@
     <PlatformName>Mac</PlatformName>
     <DefineConstants>$(DefineConstants);OSX</DefineConstants>
   </PropertyGroup>
+  <Import Project="$(SourceModDir)\References.Mac.props" Condition="Exists('$(SourceModDir)\References.Mac.props')" />
   <Import Project="ClientItems.props" />
 </Project>

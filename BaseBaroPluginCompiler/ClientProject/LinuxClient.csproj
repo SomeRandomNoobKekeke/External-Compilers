@@ -3,5 +3,6 @@
     <PlatformName>Linux</PlatformName>
     <DefineConstants>$(DefineConstants);LINUX</DefineConstants>
   </PropertyGroup>
+  <Import Project="$(SourceModDir)\References.Linux.props" Condition="Exists('$(SourceModDir)\References.Linux.props')" />
   <Import Project="ClientItems.props" />
 </Project>

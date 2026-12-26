@@ -9,7 +9,7 @@
     <!-- Add misc references here -->
 
     <!-- <Reference Include="LuaCsForBarotraumaPluginClient">
-      <HintPath>$(AppDataLocalDir)\Daedalic Entertainment GmbH\Barotrauma\WorkshopMods\Installed\3693624471\Windows\Client\LuaCsForBarotraumaPluginClient.dll</HintPath>
+      <HintPath>$(AppDataLocalDir)\Daedalic Entertainment GmbH\Barotrauma\WorkshopMods\Installed\2559634234\Windows\Client\LuaCsForBarotraumaPluginClient.dll</HintPath>
     </Reference> -->
 
   </ItemGroup>

@@ -5,4 +5,6 @@
     <!-- Add misc references here -->
 
   </ItemGroup>
+
+  <Import Project="$(SourceModDir)\References.props" Condition="Exists('$(SourceModDir)\References.props')" />
 </Project>
